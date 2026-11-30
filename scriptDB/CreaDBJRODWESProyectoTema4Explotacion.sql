@@ -5,8 +5,6 @@ CREATE TABLE IF NOT EXISTS T02_Departamento (
   T02_VolumenDeNegocio DOUBLE,
   T02_FechaBajaDepartamento DATETIME DEFAULT NULL) ENGINE=InnoDB;
 
-FLUSH PRIVILEGES;
-
 INSERT INTO T02_Departamento
   (T02_CodDepartamento,
    T02_DescDepartamento,
