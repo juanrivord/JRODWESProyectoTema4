@@ -7,8 +7,6 @@
 
 if (date_default_timezone_get()!="Europe/Madrid") date_default_timezone_set("Europe/Madrid");
 
-// define('PASSWORD', "paso");
-
 // CONF EXPLOTACION
 
 define('HOST', "mysql:host=localhost;dbname=DBJRODWESProyectoTema4");
@@ -22,7 +20,7 @@ define('PASSWORD', "EcL3o3u6qepkH!u!");
 // define('SERVER', "daw200.local.ieslossauces.es");
 // define('USER', "userJRODWESProyectoTema4");
 
-
+// define('PASSWORD', "paso");
 
 // CONF CASA
 
