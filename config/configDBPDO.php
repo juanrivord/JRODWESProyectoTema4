@@ -7,15 +7,22 @@
 
 if (date_default_timezone_get()!="Europe/Madrid") date_default_timezone_set("Europe/Madrid");
 
-define('DBNAME', "DBJRODWESProyectoTema4");
-define('PASSWORD', "paso");
+// define('PASSWORD', "paso");
+
+// CONF EXPLOTACION
+
+define('HOST', "mysql:host=localhost;dbname=DBJRODWESProyectoTema4");
+define('USER', "userJRODWESProyectoTema4");
+define('PASSWORD', "EcL3o3u6qepkH!u!");
 
 
 // CONF CLASE
 
-define('HOST', "mysql:host=daw200.local.ieslossauces.es;dbname=DBJRODWESProyectoTema4");
-define('SERVER', "daw200.local.ieslossauces.es");
-define('USER', "userJRODWESProyectoTema4");
+// define('HOST', "mysql:host=daw200.local.ieslossauces.es;dbname=DBJRODWESProyectoTema4");
+// define('SERVER', "daw200.local.ieslossauces.es");
+// define('USER', "userJRODWESProyectoTema4");
+
+
 
 // CONF CASA
 
