@@ -1,11 +1,27 @@
 <?php
-/*
- * Juan Rivera Ordoñez
+/**
+ * Proyecto Tema 4 - Configuracion de acceso a la base de datos.
+ *
  * Archivo de configuración de acceso a la base de datos MariaDB.
- * Permite alternar fácilmente entre el entorno de Casa y Clase.
+ * Permite alternar fácilmente entre el entorno de Casa y Clase
+ * comentando y descomentando el bloque de constantes correspondiente.
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 21/10/2026
+ * @version Última revisión: 03/12/2026
  */
 
+// Zona horaria de la aplicacion: si no es la de Madrid, la establecemos
 if (date_default_timezone_get()!="Europe/Madrid") date_default_timezone_set("Europe/Madrid");
+
+// ------------------------------------------------------------------
+// CONSTANTES DE CONEXION
+// DBNAME   -> nombre de la base de datos
+// PASSWORD -> contraseña del usuario de la base de datos
+// HOST     -> DSN de PDO (servidor y nombre de la base de datos)
+// SERVER   -> direccion del servidor de base de datos
+// USER     -> usuario de la base de datos
+// ------------------------------------------------------------------
 
 define('DBNAME', "DBJRODWESProyectoTema4");
 define('PASSWORD', "paso");

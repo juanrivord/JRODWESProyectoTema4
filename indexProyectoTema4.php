@@ -1,3 +1,15 @@
+<?php
+/**
+ * Proyecto Tema 4 - Indice de ejercicios.
+ *
+ * Indice de los ejercicios del Tema 4 (Tecnicas de acceso a datos en PHP) con enlaces
+ * a los scripts de la base de datos, para ejecutar cada ejercicio y para mostrar su codigo fuente.
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 15/10/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -11,7 +23,7 @@
 
 <body>
     <header id="inicio">
-            <img src="./webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
+        <img src="./webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
         <h1>TEMA 4: Técnicas de acceso a datos en PHP</h1>
     </header>
     <main>

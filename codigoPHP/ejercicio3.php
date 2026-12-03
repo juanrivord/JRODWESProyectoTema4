@@ -1,25 +1,32 @@
+<?php
+/**
+ * Ejercicio 03 (Tema 4) - Añadir un departamento.
+ *
+ * 3. Formulario con validacion que envia los datos a la base de datos y luego muestra una tabla con los datos de la tabla departamentos
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 22/10/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title>Ejercicio 2</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicio 3</title>
         <link rel="stylesheet" href="../webroot/css/style.css">
         <style>
             h3{text-align: center;}
         </style>
     </head>
-    <header id="inicio">
-            <img src="../webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
-        <h1>TEMA 4: Técnicas de acceso a datos en PHP</h1>
-    </header>
     <body>
+        <header id="inicio">
+            <img src="../webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
+            <h1>TEMA 4: Técnicas de acceso a datos en PHP</h1>
+        </header>
 
         <?php
-        /* 
-            * Juan Rivera Ordoñez
-            * 22/10/2026
-            * 3. Formulario con validacion que envia los datos a la base de datos y luego muestra una tabla con los datos de la tabla departamentos
-        */
         require_once '../core/231018libreriaValidacion.php'; // Libreria de validación utilizada
         require_once '../config/configDBPDO.php'; // Constantes mas utilizadas (conexion BD) y algunos parametros siempre utilizados
 
@@ -91,11 +98,11 @@
                 $svolumenNegocioDepInsert)
             sql;
             
-            $numRegistros = $miDB->exec($sqlInsert);
+            $numRegistros = $miDB->exec($sqlInsert); // Numero de filas insertadas
 
             echo "Se ha insertado correctamente. Filas afectadas: ".$numRegistros;
 
-            $consulta = $miDB->query("SELECT * FROM T02_Departamento");
+            $consulta = $miDB->query("SELECT * FROM T02_Departamento"); // Resultado de la consulta de todos los departamentos
 
             echo "<h3>DEPARTAMENTOS</h3>";
             echo '<table>';
@@ -182,12 +189,12 @@
             }
             ?>
         
+        <footer>
+            <address>
+                <p>&copy; 2025-2026 <span><a href="../../index.html">Juan Rivera Ordoñez</a></span>- I.E.S. Los Sauces</p>
+                <a href="https://github.com/juanrivord/JRODWESProyectoTema4"><img src="../webroot/images/github.png" alt="Imagen de github"></a>
+                <a href="../indexProyectoTema4.php"><img src="../webroot/images/casita.png" alt="Imagen de una casita"></a>
+            </address>
+        </footer>
     </body>
-    <footer>
-        <address>
-            <p>&copy; 2025-2026 <span><a href="../../index.html">Juan Rivera Ordoñez</a></span>- I.E.S. Los Sauces</p>
-            <a href="https://github.com/juanrivord/JRODWESProyectoTema4"><img src="../webroot/images/github.png" alt="Imagen de github"></a>
-            <a href="../indexProyectoTema4.php"><img src="../webroot/images/casita.png" alt="Imagen de una casita"></a>
-        </address>
-    </footer>
 </html>
